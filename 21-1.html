@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>Day (21-01-2026) Tasks (50)</h1>
+    <h1>1.</h1>
+  <h2>Even or Odd Checker</h2>
+  <input id="num" type="number" placeholder="Enter a number">
+  <button onclick="check()">Check</button>
+  <p id="result"></p>
+  <h1>2.</h1>
+<h2>Greater Value Checker</h2> <input id="a" type="number" placeholder="Enter first value"> <input id="b" type="number" placeholder="Enter second value"> <button onclick="check()">Check</button> <p id="result"></p>
+<h1>3.</h1>
+  <h2>Highest Mark Finder</h2> <input id="m1" type="number" placeholder="Enter mark 1"><br> <input id="m2" type="number" placeholder="Enter mark 2"><br> <input id="m3" type="number" placeholder="Enter mark 3"><br> <button onclick="findHighest()">Check Highest</button> <p id="result"></p>
+<h1>4.</h1> 
+<h2>Positive / Negative / Zero Checker</h2> <input id="num" type="number" placeholder="Enter a number"> <button onclick="check()">Check</button> <p id="result"></p>
+<h1>5.</h1>
+<h2>Sum from 1 to N</h2> <input id="num" type="number" placeholder="Enter N"> <button onclick="findSum()">Calculate</button> <p id="result"></p>
+<h1>6.</h1>
+<h2>Reverse Number</h2> <input id="num" type="number" placeholder="Enter a number"> <button onclick="reverseNum()">Reverse</button> <p id="result"></p>
+<h1>7.</h1>
+<h2>Word Reverser</h2> <input id="word" type="text" placeholder="Enter a word"> <button onclick="reverseWord()">Reverse</button> <p id="result"></p>
+<h1>8.</h1>
+<h2>Palindrome Checker</h2> <input id="word" type="text" placeholder="Enter a word"> <button onclick="checkPalindrome()">Check</button> <p id="result"></p>
+<h1>9.</h1>
+<h2>Vowel Counter</h2> <input id="sentence" type="text" placeholder="Enter a sentence"> <button onclick="countVowels()">Count Vowels</button> <p id="result"></p>
+<h1>10.</h1>
+<h2>Factorial Calculator</h2> <input id="num" type="number" placeholder="Enter a number"> <button onclick="findFactorial()">Calculate</button> <p id="result"></p>
+<h1>11.</h1>
+<h2>Fibonacci Numbers</h2> <input id="num" type="number" placeholder="Enter N"> <button onclick="showFibonacci()">Show</button> <p id="result"></p>
+<h1>12.</h1>
+<h2>Prime Number Checker</h2> <input id="num" type="number" placeholder="Enter a number"> <button onclick="checkPrime()">Check</button> <p id="result"></p>
+<h1>13.</h1>
+<h2>Digit Counter</h2> <input id="num" type="number" placeholder="Enter a number"> <button onclick="countDigits()">Count Digits</button> <p id="result"></p>
+<h1>14.</h1>
+<h2>Sum of Digits</h2> <input id="num" type="number" placeholder="Enter a number"> <button onclick="sumDigits()">Calculate</button> <p id="result"></p>
+<h1>15.</h1>
+<h2>Celsius to Fahrenheit Converter</h2> <input id="celsius" type="number" placeholder="Enter Celsius"> <button onclick="convert()">Convert</button> <p id="result"></p>
+<h1>16.</h1>
+<h2>Array Average</h2> <script>// let array = [10, 20, 30, 40, 50]; // example array let sum = 0; for(let i=0; i<arr.length; i++){ sum += arr[i]; } let avg = sum / arr.length; document.write("Average: " + avg); </script>
+<h1>17.</h1>
+<h2>Highest Value Finder</h2> <script> let number = [12, 45, 7, 89, 23]; // example list let highest = Math.max(...numbers); document.write("Highest value: " + highest); </script>
+<h1>18.</h1>
+<h2>Lowest Value Finder</h2> <script> let numbers = [12, 45, 7, 89, 23]; // example list let lowest = Math.min(...numbers); document.write("Lowest value: " + lowest); </script>
+<h1>19.</h1>
+<h2>Count Even Numbers</h2> <script> let array = [1, 2, 3, 4, 6, 9, 12]; // example array let count = 0; for(let i=0; i<arr.length; i++){ if(arr[i] % 2 === 0){ count++; } } document.write("Total even numbers: " + count); </script>
+<h1>20.</h1>
+<h2>Unique Values</h2> <script> let arr = [10, 20, 10, 30, 20, 40, 30]; // example list let unique = [...new Set(arr)]; document.write("Unique values: " + unique.join(", ")); </script>
+<h1>21.</h1>
+<h2>Leap Year Checker</h2> <input id="year" type="number" placeholder="Enter a year"> <button onclick="checkLeap()">Check</button> <p id="result"></p>
+<h1>22.</h1>
+<h2>Ascending Order</h2> <script> // let arr = [34, 12, 5, 67, 23]; // example list arr.sort(function(a, b){ return a - b; }); document.write("Ascending order: " + arr.join(", ")); </script>
+<h1>23.</h1>
+<h2>Swap Two Numbers</h2> <script> let a = 5, b = 10; // example values document.write("Before swap: a=" + a + ", b=" + b + "<br>"); // swap without extra variable a = a + b; b = a - b; a = a - b; document.write("After swap: a=" + a + ", b=" + b); </script>
+<h1>24.</h1>
+<h3>Find String Length</h3> <input type="text" id="myString" placeholder="Enter a string"> <button onclick="findLength()">Show Length</button> <p id="result"></p> <script> function findLength() { let str = document.getElementById("myString").value; let count = 0; // loop until end of string for (let i = 0; str[i] !== undefined; i++) { count++; } document.getElementById("result").innerText = "Length of string: " + count; } </script> </body>
+<h1>25.</h1>
+<h3>Word Count Finder</h3> <input type="text" id="sentence" placeholder="Enter a sentence"> <button onclick="countWords()">Show Word Count</button> <p id="result"></p>
+<h1>26.</h1>
+<h3>Anagram Checker</h3> <input type="text" id="word1" placeholder="Enter first word"> <input type="text" id="word2" placeholder="Enter second word"> <button onclick="checkAnagram()">Check</button> <p id="result"></p>
+<h1>27.</h1>
+<h3>Find Second Largest Number</h3> <input type="text" id="numbers" placeholder="Enter numbers separated by spaces"> <button onclick="findSecondLargest()">Show Second Largest</button> <p id="result"></p>
+<h1>28.</h1>
+<h3>Merged Array Without Duplicates</h3> <div id="result"></div> <script> // Two arrays let arr1 = [1, 2, 3, 4]; let arr2 = [3, 4, 5, 6]; // Merge and remove duplicates using Set let merged = [...new Set([...arr1, ...arr2])]; // Display result document.getElementById("result").innerHTML = merged.join(", "); </script>
+<h1>29.</h1>
+<h3>Count of Each Value</h3> <div id="result"></div> <script> // Given list of values let values = ["apple", "banana", "apple", "orange", "banana", "apple"]; // Object to store counts let counts = {}; // Count each value values.forEach(function(item) { counts[item] = (counts[item] || 0) + 1; }); // Display result let output = ""; for (let key in counts) { output += key + " : " + counts[key] + "<br>"; }
+    document.getElementById("result").innerHTML = output; </script>
+<h1>30.</h1>    
+<h3>Enter a word:</h3> <input type="text" id="word"> <button onclick="findChar()">Check</button> <p id="result"></p>
+<h1>31.</h1>
+<h3>Flattened Array</h3> <div id="result"></div> <script> // Nested array let nested = [1, [2, 3], [4, 5], 6]; // Flatten one level let flat = nested.flat(); // Display result document.getElementById("result").innerHTML = flat.join(", "); </script>
+<h1>32.</h1>
+<h3>Truthy Values in Array</h3> <div id="result"></div> <script> // Array with mixed values let arr = [0, 1, false, 2, "", 3, null, "hello", undefined, NaN, "world"]; // Filter truthy values let truthy = arr.filter(Boolean); // Display result document.getElementById("result").innerHTML = truthy.join(", "); </script>
+<h1>33.</h1>
+<h3>Common Values in Arrays</h3> <div id="result"></div> <script> // Two arrays let arr1 = [1, 2, 3, 4, 5]; let arr2 = [3, 4, 5, 6, 7]; // Find common values let common = arr1.filter(value => arr2.includes(value)); // Display result document.getElementById("result").innerHTML = common.join(", "); </script>
+<h1>34.</h1>
+<h3>Rotate Array by K Positions</h3> <div id="result"></div> <script> // Given array and K let arr = [1, 2, 3, 4, 5]; let K = 2; // rotate by 2 positions // Rotation logic K = K % arr.length; // handle if K > length let rotated = arr.slice(-K).concat(arr.slice(0, -K)); // Display result document.getElementById("result").innerHTML = rotated.join(", "); </script>
+<h1>35.</h1>
+<h3>Enter a sentence:</h3> <input type="text" id="sentence"> <button onclick="findLongest()">Find Longest Word</button> <p id="result"></p>
+<h1>36.</h1>
+<h3>Enter a sentence:</h3> <input type="text" id="sentence"> <button onclick="toTitleCase()">Convert</button> <p id="result"></p>
+<h1>37.</h1>
+<h3>Enter a string:</h3> <input type="text" id="text"> <button onclick="checkUnique()">Check</button> <p id="result"></p>
+<h1>38.</h1>
+<h3>Group Values by Type</h3> <div id="result"></div> <script> // Array with mixed data types let arr = [1, "hello", true, 42, "world", false, {a:1}, [2,3], null, undefined]; // Object to store grouped values let groups = {}; arr.forEach(function(item) { let type = typeof item; // Special case for null and arrays if (item === null) { type = "null"; } else if (Array.isArray(item)) { type = "array"; }
+    // Add item to its type group if (!groups[type]) { groups[type] = []; } groups[type].push(item); }); // Display result let output = ""; for (let key in groups) { output += key + " : " + JSON.stringify(groups[key]) + "<br>"; } document.getElementById("result").innerHTML = output; </script>
+<h1>39.</h1>    
+<h3>Find Missing Number in Sequence</h3> <div id="result"></div> <script> // Example sequence with one missing number let arr = [1, 2, 3, 5]; // Missing 4 // Find missing number let n = arr.length + 1; // total numbers should be length+1 let expectedSum = (n * (n + 1)) / 2; // sum of 1..n let actualSum = arr.reduce((a, b) => a + b, 0); let missing = expectedSum - actualSum; // Display result document.getElementById("result").innerHTML = "Missing number: " + missing; </script>
+<h1>40.</h1>
+<h3>Enter a string:</h3> <input type="text" id="text"> <button onclick="countChars()">Count</button> <p id="result"></p>
+<h1>41.</h1>
+<h3>Words in Uppercase</h3> <div id="result"></div> <script> // Given list of words let words = ["apple", "banana", "cherry", "grape"]; // Convert each word to uppercase let upperWords = words.map(word => word.toUpperCase()); // Display result document.getElementById("result").innerHTML = upperWords.join(", "); </script>
+<h1>42.</h1>
+<h3>Check if Array is Sorted</h3> <div id="result"></div> <script> // Given numeric array let arr = [1, 2, 3, 4, 5]; // Try changing values // Function to check sorted function isSorted(array) { for (let i = 0; i < array.length - 1; i++) { if (array[i] > array[i + 1]) { return false; } } return true; } // Display result let result = isSorted(arr) ? "Array is sorted" : "Array is not sorted"; document.getElementById("result").innerHTML = result; </script>
+<h1>43.</h1>
+<h3>Split Array into Chunks</h3> <div id="result"></div> <script> // Given array and chunk size let arr = [1, 2, 3, 4, 5, 6, 7]; let size = 3; // chunk size // Function to split array function chunkArray(array, size) { let result = []; for (let i = 0; i < array.length; i += size) { result.push(array.slice(i, i + size)); } return result; } // Get chunks let chunks = chunkArray(arr, size);
+    // Display result document.getElementById("result").innerHTML = JSON.stringify(chunks); </script>
+<h1>44.</h1>    
+<h3>Remove Value from Array</h3> <div id="result"></div> <script> // Given array and value let arr = [1, 2, 3, 4, 5]; let valueToRemove = 3; // value to remove // Remove value using filter let newArr = arr.filter(item => item !== valueToRemove); // Display result document.getElementById("result").innerHTML = newArr.join(", "); </script>
+<h1>45.</h1>
+<h3>Common Elements</h3> <div id="result"></div> <script> // Multiple arrays let arr1 = [1, 2, 3, 4, 5]; let arr2 = [2, 3, 5, 7, 9]; let arr3 = [3, 5, 11, 2]; // Find common elements let common = arr1.filter(value => arr2.includes(value) && arr3.includes(value)); // Display result document.getElementById("result").innerHTML = common.join(", "); </script>
+<h1>46.</h1>
+<h3>Random Number Generator</h3> <p>Enter a range:</p> Min: <input type="number" id="min" value="1"> Max: <input type="number" id="max" value="10"> <button onclick="generateRandom()">Generate</button> <p id="result"></p>
+<h1>47.</h1>
+<h3>Enter Email:</h3> <input type="text" id="email"> <button onclick="validateEmail()">Check</button> <p id="result"></p>
+<h1>48.</h1>
+<h3>Student Marks</h3> <div id="result"></div> <script> // Given list of student marks let marks = [85, 90, 78, 92, 88]; // Calculate total let total = marks.reduce((sum, mark) => sum + mark, 0); // Calculate average let average = total / marks.length; // Display result document.getElementById("result").innerHTML = "Total Marks: " + total + "<br>" + "Average Marks: " + average.toFixed(2); </script>
+<h1>49.</h1>
+<h3>Sort Objects by Property</h3> <div id="result"></div> <script> // List of objects let students = [ { name: "Arun", age: 22 }, { name: "Bala", age: 19 }, { name: "Chitra", age: 24 }, { name: "Divya", age: 21 } ]; // Sort by age property students.sort((a, b) => a.age - b.age); // Display result let output = students.map(s => s.name + " (" + s.age + ")").join("<br>"); document.getElementById("result").innerHTML = output; </script>
+<h1>50.</h1>
+<h3>Array Copy Without Reference</h3> <div id="result"></div> <script> // Original array let arr = [1, 2, 3, 4, 5]; // Create a copy (independent, no shared reference) let copy = [...arr]; // using spread operator // Modify copy to show independence copy.push(6); // Display both arrays document.getElementById("result").innerHTML = "Original Array: " + arr.join(", ") + "<br>" + "Copied Array: " + copy.join(", "); </script>
+
+</body>
+</html>
